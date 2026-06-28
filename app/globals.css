@@ -52,7 +52,7 @@ img {
 }
 
 .body-lg {
-  @apply text-base leading-8 text-charcoal/68 sm:text-lg;
+  @apply text-base leading-8 text-charcoal/[0.68] sm:text-lg;
 }
 
 .glass {
